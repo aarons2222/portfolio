@@ -3,26 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>YourPod · Support</title>
-  <meta name="description" content="How to play your first track, connect your Music library and use the click wheel on iPhone.">
+  <title>YourPod – A click-wheel music player for iPhone</title>
+  <meta name="description" content="Rediscover your Music library with a haptic click wheel, Cover Flow and an album wall on iPhone Duo. Get YourPod, find support or download the press kit.">
   <link rel="canonical" href="https://aaronstrickland.dev/yourpod/">
-  <link rel="stylesheet" href="/yourpod/site.css">
-  <link rel="icon" href="/yourpod/icon.png" type="image/png">
+  <link rel="icon" href="./media/icon.png" type="image/png">
+  <meta name="apple-itunes-app" content="app-id=6848137130, affiliate-data=pt=1649180&amp;ct=yourpod_web">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="YourPod – Your thumb still remembers.">
+  <meta property="og:description" content="Turn the wheel, pick an album and press play. A click-wheel music player for iPhone.">
+  <meta property="og:url" content="https://aaronstrickland.dev/yourpod/">
+  <meta property="og:image" content="https://aaronstrickland.dev/yourpod/media/share.jpg">
+  <meta property="og:image:alt" content="YourPod in Silver showing Golden Hour on the iPhone Duo outer display.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@YourPodApp">
+  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./player.css">
+  <script src="./player.js" defer></script>
 </head>
 <body>
-<header>
-  <a class="brand" href="/yourpod/"><img src="/yourpod/icon.png" width="46" height="46" alt="">YourPod</a>
-  <a href="/yourpod/privacy/">Privacy policy</a>
+<header class="wrap">
+  <a class="brand" href="./"><img src="./media/icon.png" width="46" height="46" alt="">YourPod</a>
+  <nav><a href="#support">Support</a><a href="#press">Press kit</a></nav>
 </header>
 <main>
-  <div class="intro">
-    <h1>YourPod support</h1>
-    <p>Choose an album, turn the wheel and press the centre button to play a track.</p>
-  </div>
+  <section class="lead">
+    <div class="wrap split">
+      <div class="message">
+        <h1>Your thumb<br>still remembers<span>.</span></h1>
+        <p>Turn the wheel. Feel each click. Find that album you used to play from start to finish.</p>
+        <a class="get" data-store href="https://apps.apple.com/gb/app/yourpod/id6848137130?pt=1649180&amp;ct=yourpod_web&amp;mt=8">Get YourPod on the App Store <span aria-hidden="true">↗</span></a>
+        <small>£1.99 in the UK &nbsp;·&nbsp; iPhone with iOS 27.0 or later</small>
+      </div>
+      <figure>
+        <div class="player">
+          <img src="./media/silver.webp" id="shot" alt="YourPod in Silver, playing Golden Hour by Marlow on iPhone Duo." fetchpriority="high" width="850" height="1185">
+        </div>
+        <div class="switch" hidden role="group" aria-label="Choose a screenshot">
+          <button aria-pressed="true" data-shot="silver">Playing</button>
+          <button aria-pressed="false" data-shot="graphite">Cover Flow</button>
+          <button aria-pressed="false" data-shot="menu">Menu</button>
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap split library">
+    <img class="wide" src="./media/albums.webp" alt="The open iPhone Duo display showing a silver click wheel next to a grid of nine album covers." width="1600" height="1162" loading="lazy">
+    <div>
+      <h2>Remember it <br>by the cover?</h2>
+      <p>Browse the Music library on your iPhone with Cover Flow. On iPhone Duo, unfold your phone and turn it sideways to see your albums beside the wheel.</p>
+      <p>Choose <strong>Try Demo Albums</strong> during setup to explore the collection shown here without giving access to your library.</p>
+    </div>
+  </section>
+  <section class="help" id="support">
+    <h2 class="big">YourPod support</h2>
   <h2>Getting started</h2>
   <details open>
     <summary>Can I try YourPod without an Apple Music subscription?</summary>
-    <p>Yes. Tap Get Started, then Continue, Try Demo Albums and Done. Open Music → Albums → Afterglow and choose Golden Hour. The demo tracks come with the app and play offline.</p>
+    <p>Yes. Use the wheel to choose Get Started, then Continue, Try Demo Albums and Done. Open Music → Albums → Afterglow and choose Golden Hour. The demo tracks come with the app and play offline.</p>
   </details>
   <details>
     <summary>How do I switch to my own library?</summary>
@@ -39,18 +76,33 @@
   </details>
   <details>
     <summary>How do I go back?</summary>
-    <p>Press MENU once to go back one screen. Hold MENU to return to the main menu. You can also tap a menu row directly to open it.</p>
+    <p>Press MENU once to go back one screen. Hold MENU to return to the main menu. Turn the wheel to highlight a menu item and press the centre button to select it.</p>
   </details>
   <details>
     <summary>Can I change how the wheel looks and feels?</summary>
     <p>Go to Settings → General to adjust the scroll speed, clicker and haptics. Choose Finish to switch between Silver, Graphite and Limited.</p>
+  </details>
+  <details>
+    <summary>Can I use Spotify?</summary>
+    <p>YourPod works with the Music library on your iPhone. It doesn’t connect to Spotify. You can use music synced from your computer or explore the included demo albums.</p>
   </details>
   <aside>
     <h2>Contact Aaron Strickland</h2>
     <p>Include your iPhone model, iOS version and what happened. Please leave out private photos, account details and passwords.</p>
     <a href="mailto:aaron.strickland@icloud.com?subject=YourPod%20support">aaron.strickland@icloud.com</a>
   </aside>
+
+  </section>
+  <section class="help" id="press">
+    <h2 class="big">For the press</h2>
+    <p>Five full-resolution screenshots from the iPhone simulator, the app icon and a short guide to trying YourPod.</p>
+    <div class="links"><a href="./YourPod-Press.zip" download>Download press kit (10.5 MB ZIP)</a>
+    <a href="./YourPod-Facts.pdf">View fact sheet (PDF)</a></div>
+  </section>
 </main>
-<footer>© 2026 Aaron Strickland <a href="/yourpod/privacy/">Privacy policy</a></footer>
+<footer class="wrap">
+  <div class="links"><a href="https://www.facebook.com/profile.php?id=61597284376543">Facebook</a><a href="https://x.com/YourPodApp">X @YourPodApp</a><a href="./privacy/">Privacy</a><a data-store href="https://apps.apple.com/gb/app/yourpod/id6848137130?pt=1649180&amp;ct=yourpod_web&amp;mt=8">App Store ↗</a></div>
+  <small>© 2026 Aaron Strickland. YourPod is an independent app with no Apple affiliation.</small>
+</footer>
 </body>
 </html>
