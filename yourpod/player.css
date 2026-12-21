@@ -35,12 +35,22 @@ button[aria-pressed=true] {color:var(--ink);background:white}
 #press .links {margin-top:18px;font-weight:600;gap:12px 28px}
 footer.wrap {margin-top:0;gap:20px}
 footer small {font-size:.87rem}
+.chart-link {display:inline-block;margin-top:30px;color:white;font-size:1rem;font-weight:600;text-decoration:none;line-height:1.4;letter-spacing:-.02em}
+.chart-link span {font-size:.84rem;font-weight:400;color:#eef1ff;letter-spacing:0}
+.chart-link:hover span {text-decoration:underline}
+.pass-along {margin-top:26px}
+#share {display:inline-flex;align-items:center;gap:10px;border:1px solid currentColor;color:var(--link);min-height:46px}
+#share:hover {background:var(--blue);color:white}
+#share-status {display:inline-block;margin:6px 0 6px 12px;font-size:.9rem}
+.pass-along input {width:100%;font:inherit;padding:8px;margin-top:12px}
+#charts {scroll-margin-top:30px}
 @media(max-width:800px){
   .split {grid-template-columns:1fr;gap:0}
   .message {padding:44px 0 0;text-align:center}
   h1 {font-size:clamp(2.6rem,10.7vw,4.4rem)}
   .lead p {margin:18px auto 23px;max-width:31ch}
   .message small {font-size:.81rem}
+  .chart-link {font-size:.9rem;margin-top:20px}
   .player img {width:clamp(222px,58vw,300px)}
   figure {padding-top:32px}
   .library {display:flex;flex-direction:column-reverse;gap:32px;max-width:550px}
