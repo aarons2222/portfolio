@@ -3,22 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>YourPod – A click-wheel music player for iPhone</title>
-  <meta name="description" content="Rediscover your Music library with a haptic click wheel, Cover Flow and an album wall on iPhone Duo. Get YourPod, find support or download the press kit.">
+  <title>YourPod – A click-wheel music player for iPhone Duo</title>
+  <meta name="description" content="Use the click wheel on the outer screen of iPhone Duo. Unfold it to browse nine album covers at once. Play music from your library or import MP3 and FLAC files.">
   <link rel="canonical" href="https://aaronstrickland.dev/yourpod/">
   <link rel="icon" href="./media/icon.png" type="image/png">
   <meta name="apple-itunes-app" content="app-id=6848137130, affiliate-data=pt=1649180&amp;ct=yourpod_web">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="YourPod – Your thumb still remembers.">
-  <meta property="og:description" content="Turn the wheel, pick an album and press play. A click-wheel music player for iPhone.">
+  <meta property="og:title" content="YourPod – Unfold your music on iPhone Duo.">
+  <meta property="og:description" content="One click wheel on the outside. Nine album covers when you open iPhone Duo in landscape.">
   <meta property="og:url" content="https://aaronstrickland.dev/yourpod/">
-  <meta property="og:image" content="https://aaronstrickland.dev/yourpod/media/share.jpg">
-  <meta property="og:image:alt" content="YourPod in Silver showing Golden Hour on the iPhone Duo outer display.">
-  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@YourPodApp">
   <link rel="stylesheet" href="./site.css">
   <link rel="stylesheet" href="./player.css">
   <script src="./player.js" defer></script>
+  <meta property="og:image" content="https://aaronstrickland.dev/yourpod/media/yourpod-duo.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="YourPod for iPhone Duo. Cover Flow on the outer screen and nine album covers beside the wheel when unfolded.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aaronstrickland.dev/yourpod/media/yourpod-duo.jpg">
+  <meta name="twitter:image:alt" content="YourPod for iPhone Duo. Cover Flow on the outer screen and nine album covers beside the wheel when unfolded.">
 </head>
 <body>
 <header class="wrap">
@@ -29,30 +34,47 @@
   <section class="lead">
     <div class="wrap split">
       <div class="message">
-        <h1>Your thumb<br>still remembers<span>.</span></h1>
-        <p>Turn the click wheel on your iPhone. Find that album you used to play from start to finish.</p>
-        <a class="get" data-store href="https://apps.apple.com/gb/app/yourpod/id6848137130?pt=1649180&amp;ct=yourpod_web&amp;mt=8">Get YourPod on the App Store <span aria-hidden="true">↗</span></a>
-        <small>£1.99 in the UK &nbsp;·&nbsp; iPhone with iOS 27.0 or later</small>
-        <a class="chart-link" href="#charts">No. 1 in paid iPhone Music in seven markets<br><span>20–21 December 2026 &nbsp;·&nbsp; See the charts ↓</span></a>
+        <strong class="duo-label">YourPod for iPhone Duo</strong>
+        <h1>Unfold <br>your music<span>.</span></h1>
+        <p>Turn the wheel on the outer screen. Unfold your Duo and turn it sideways to browse nine albums at once.</p>
+        <div class="purchase">
+          <a class="get" data-store href="https://apps.apple.com/app/apple-store/id6848137130?pt=1649180&amp;ct=yourpod_web&amp;mt=8">Get YourPod on the App Store <span aria-hidden="true">↗</span></a>
+          <button type="button" class="scan" popovertarget="on-phone">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM11 12h4v3h4m-7 0v3h3m3-7v2m0 4v2"/></svg>
+            Scan to download
+          </button>
+          <div popover id="on-phone" role="dialog" aria-labelledby="qr-title">
+            <button type="button" aria-label="Close QR code" popovertarget="on-phone" popovertargetaction="hide" autofocus>×</button>
+            <h2 id="qr-title">Get YourPod on iPhone Duo</h2>
+            <img src="./media/desktop.png" alt="QR code linking to YourPod on the App Store" width="212" height="212">
+            <p>Point the camera on your device at the code and tap the link to open the App Store.</p>
+          </div>
+        </div>
+        <small>£1.99 once in the UK &nbsp;·&nbsp; iOS or iPadOS 26+</small>
+        <a class="chart-link" href="#charts">No. 1 in paid iPhone Music in eight markets<br><span>20–21 December 2026 &nbsp;·&nbsp; See the charts ↓</span></a>
       </div>
+      <figure class="duo-pair" aria-label="YourPod on both iPhone Duo displays">
+        <img class="closed" src="./media/graphite.webp" alt="Cover Flow above the black click wheel on the iPhone Duo outer screen." width="850" height="1185" fetchpriority="high">
+        <img class="wide" src="./media/albums.webp" alt="The open iPhone Duo display showing a silver click wheel next to a grid of nine album covers." width="1600" height="1162" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+  <section class="wrap split library">
       <figure>
         <div class="player">
-          <img src="./media/silver.webp" id="shot" alt="YourPod in Silver, playing Golden Hour by Marlow on iPhone Duo." fetchpriority="high" width="850" height="1185">
+          <img src="./media/silver.webp" id="shot" alt="YourPod in Silver, playing Golden Hour by Marlow on iPhone Duo." loading="lazy" width="850" height="1185">
         </div>
-        <div class="switch" hidden role="group" aria-label="Choose a screenshot">
+        <div class="switch" hidden role="group" aria-label="Explore the Duo outer screen">
           <button aria-pressed="true" data-shot="silver">Playing</button>
           <button aria-pressed="false" data-shot="graphite">Cover Flow</button>
           <button aria-pressed="false" data-shot="menu">Menu</button>
         </div>
       </figure>
-    </div>
-  </section>
-  <section class="wrap split library">
-    <img class="wide" src="./media/albums.webp" alt="The open iPhone Duo display showing a silver click wheel next to a grid of nine album covers." width="1600" height="1162" loading="lazy">
     <div>
-      <h2>Remember it <br>by the cover?</h2>
-      <p>Browse the Music library on your iPhone with Cover Flow. On iPhone Duo, unfold your phone and turn it sideways to see your albums beside the wheel.</p>
-      <p>Choose <strong>Try Demo Albums</strong> during setup to explore the collection shown here without giving access to your library.</p>
+      <h2>Your thumb <br>still remembers.</h2>
+      <p>Turn the wheel to browse the albums in your Apple Music library. Press the centre to pick a record and start at track one.</p>
+      <p>Still got your old MP3s or FLACs? Import a folder from Files and listen offline without a subscription.</p>
+      <p><a href="./offline-music/index.html">How to import an album from Files →</a></p>
       <div class="pass-along" hidden>
         <button type="button" id="share">
           <svg width="20" height="22" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13V2m-4 4 4-4 4 4M5 9H2v11h16V9h-3"/></svg>
@@ -65,28 +87,103 @@
   </section>
   <section class="help" id="support">
     <h2 class="big">YourPod support</h2>
+  <details id="album-wall">
+    <summary>How do I browse by album cover on iPhone Duo?</summary>
+    <p>Unfold your Duo, hold it sideways and choose <strong>Music → Albums</strong>. As you turn the wheel on the left, a blue outline follows the matching cover on the right. Press the centre to see its tracks.</p>
+    <p>Seeing one large cover instead? If you’re in full-screen Cover Flow, turn your Duo upright and press MENU to leave Cover Flow. Turn it sideways again to see the grid.</p>
+    <p>The album wall starts with three covers across. Spread two fingers on the covers to see two larger sleeves per row. Pinch them together to fit up to four.</p>
+    <p>Importing your own MP3s? YourPod reads the artwork embedded in the files. You can also choose <strong>Try Demo Albums</strong> during setup to explore the wall without sharing your library.</p>
+  </details>
+  <details id="music-services">
+    <summary>Does YourPod work with Apple Music, Spotify or YouTube Music?</summary>
+    <p>Choose <strong>Use My Music</strong> during setup and allow library access. You can then browse your Apple Music albums, songs and playlists with the wheel. Streaming from the Apple Music catalogue requires a separate subscription.</p>
+    <p>YourPod doesn’t connect to Spotify or YouTube Music. You can play music synced from your computer or import your own MP3 and FLAC files without a subscription.</p>
+  </details>
+  <details id="listening">
+    <summary>Can I play my own music, radio and podcasts in one app?</summary>
+    <p>Yes. On the outer screen of iPhone Duo, turn the wheel to choose what to listen to.</p>
+    <p><strong>Your albums</strong> · Choose Music → Local Files → Import Folder. Pick a folder of MP3s or FLACs in Files. The imported copies play offline.</p>
+    <p><strong>UK radio</strong> · Choose Radio → Stations A–Z. If Radio is hidden, enable it in Settings → Main Menu. Live radio needs an internet connection.</p>
+    <p><strong>Podcasts</strong> · Copy a show’s public HTTPS RSS feed link. Choose Podcasts → Add Show and press the centre button to paste it. Episodes stream from the publisher. Hold the centre button on the show and choose Refresh Show for new episodes.</p>
+    <p>Apple Podcasts subscriptions and listening history don’t sync with YourPod.</p>
+  </details>
+  <details id="price">
+    <summary>Is there a monthly fee?</summary>
+    <p>No. YourPod costs £1.99 once in the UK.</p>
+  </details>
+  <details id="compatibility">
+    <summary>Do I need an iPhone Duo?</summary>
+    <p>No. On iPhone Duo, you can use the click wheel on the outer screen and unfold the phone to browse nine album covers at once. YourPod also works on other iPhones running iOS 26 or later and on iPads running iPadOS 26 or later.</p>
+  </details>
+  <h2>New in 1.0.9</h2>
+  <details id="equaliser">
+    <summary>Want a little more bass?</summary>
+    <p>On the outer screen of iPhone Duo, turn the wheel to <strong>Settings → EQ → Bass Booster</strong> and press the centre button. Choose Off to hear the original sound.</p>
+    <p>The 11 presets work with imported MP3s and FLACs and the demo albums.</p>
+  </details>
+  <details id="add-station">
+    <summary>How do I add my own radio station?</summary>
+    <p>Copy the station’s direct HTTPS stream link. Its home page won’t work. If Radio is hidden, turn it on in <strong>Settings → Main Menu → Radio</strong>.</p>
+    <p>Choose <strong>Radio → Add Station → Paste Stream URL</strong>. Choose <strong>Station Name</strong> to change the suggested name, then choose <strong>Save Station</strong>. YourPod checks the stream before adding it to My Stations. Hold the centre button there to change a name or link.</p>
+    <p>If it won’t save, check that the broadcaster allows playback in other apps. Use a direct live audio link, not a .pls or .m3u playlist. A link that requires a sign-in may fail.</p>
+  </details>
+  <details id="edit-metadata">
+    <summary>Can I correct a track name without changing my files?</summary>
+    <p>With Local Files selected, choose <strong>Music → Local Files → Edit Metadata</strong>. Select the song and change the title, artist, album, track number or year. Choose <strong>Done → Save Changes</strong>. Your edits stay in YourPod. Your original files stay untouched.</p>
+    <p>Missing a track in <strong>Music → Time Capsule</strong>? A reissue may have a later date. Choose <strong>Year → Clear</strong>, enter the original release year and save your changes. Return to Time Capsule and choose that year to find the track.</p>
+  </details>
+  <details id="resume">
+    <summary>How do I pick up where I left off?</summary>
+    <p>Press Play to resume your song or podcast. YourPod remembers your queue, shuffle order and position. For radio, Play takes you back to the live stream.</p>
+  </details>
+  <h2>Exploring your library</h2>
+  <details open>
+    <summary>What did 2008 sound like?</summary>
+    <p>Open Music → Time Capsule and choose a year. For the whole decade, choose Decades → 2000–2009 → Shuffle Songs. A song needs a release year in Music or a date tag in the imported file to appear here.</p>
+    <p>For an old favourite, try Music → Forgotten Favourites. Look for songs you rated highly or played often, then left unheard for at least 90 days.</p>
+  </details>
+  <details>
+    <summary>How do I play my MP3 and FLAC files?</summary>
+    <p>Open Music → Local Files. Choose Import Files or Import Folder and select your music in Files. YourPod makes a separate copy for offline listening. Keep your originals. <a href="./offline-music/index.html#guide">Follow the four steps to import an album</a>.</p>
+    <p>Choose Settings → General → Music Library to switch between Local Files, My Music and Demo Albums.</p>
+  </details>
+  <details id="classic-mode">
+    <summary>How do I get the white player with separate buttons?</summary>
+    <p>On the outer screen of iPhone Duo, choose <strong>Settings → General → Classic Mode</strong> and press the centre button. Trace a circle on the inner white wheel to scroll. The left and right buttons move up and down a list.</p>
+    <p>Switch Classic Mode off to bring back the click wheel and your saved finish.</p>
+  </details>
+  <details>
+    <summary>How do I change the language?</summary>
+    <p>Go to Settings → Language. Turn the wheel and press the centre to choose English, Español (México), Français, Deutsch or 简体中文.</p>
+  </details>
   <h2>Getting started</h2>
   <details open>
     <summary>Can I try YourPod without an Apple Music subscription?</summary>
-    <p>Yes. Use the wheel to choose Get Started, then Continue, Try Demo Albums and Done. Open Music → Albums → Afterglow and choose Golden Hour. The demo tracks come with the app and play offline.</p>
+    <p>Yes. Choose your language if prompted, then choose Try Demo Albums during setup. Open Music → Albums → Afterglow and choose Golden Hour. The demo tracks come with the app and play offline.</p>
   </details>
   <details>
     <summary>How do I switch to my own library?</summary>
-    <p>Open Settings → General → Quick Setup in YourPod. Choose Use My Music during setup and allow access. YourPod reads albums, songs and playlists from the Music library on your iPhone.</p>
+    <p>Open Settings → General → Quick Setup in YourPod. Choose Use My Music during setup and allow access. YourPod reads albums, songs and playlists from the Music library on your iPhone or iPad.</p>
   </details>
   <details>
     <summary>Why are some albums or playlists missing?</summary>
-    <p>Check the Library tab in Apple Music on the same iPhone. If you only see the demo collection in YourPod, open Settings → General → Quick Setup, choose Use My Music and allow library access.</p>
-    <p>If other albums are showing, version 1.0.3 can miss tracks saved only in a playlist or show incomplete albums in a large library. You don’t need to rebuild your playlists. <a href="#contact">Tell me what’s missing</a> and whether it appears under Songs in Apple Music.</p>
+    <p>Check the Library tab in Apple Music on the same device. If you only see the demo collection in YourPod, open Settings → General → Quick Setup, choose Use My Music and allow library access.</p>
+    <p>Update to 1.0.8 or later for fixes to missing playlists and incomplete albums. Go to Settings → General → Music Library and select My Music again to reload it. If anything is still missing, <a href="#contact">tell me which playlist or album</a> and whether the tracks appear under Songs in Apple Music.</p>
   </details>
   <details>
     <summary>Why do I still see demo albums?</summary>
-    <p>Check that your music appears in the Music app’s Library tab. In iPhone Settings, open Privacy &amp; Security → Media &amp; Apple Music and check YourPod’s access. Run Quick Setup again and choose Use My Music. Some songs require a download, an internet connection or an active subscription.</p>
+    <p>Check that your music appears in the Music app’s Library tab. In your device settings, open Privacy &amp; Security → Media &amp; Apple Music and check YourPod’s access. Run Quick Setup again and choose Use My Music. Some songs require a download, an internet connection or an active subscription.</p>
+  </details>
+  <details id="uk-radio">
+    <summary>How do I find a UK radio station and save it?</summary>
+    <p>If Radio is missing, turn it on in <strong>Settings → Main Menu → Radio</strong>. Go back to the main menu and choose <strong>Radio → Stations A–Z</strong>. Turn the wheel to find a station and press the centre button to listen.</p>
+    <p>Hold the centre button and choose <strong>Add to Favourites</strong>. Your saved stations appear under Radio → Favourites.</p>
+    <p>Radio needs an internet connection. To add a station outside the directory, choose <strong>Radio → Add Station</strong> and paste its direct HTTPS stream link.</p>
   </details>
   <h2>Using the wheel</h2>
   <details open>
     <summary>How do I skip to a point in a song?</summary>
-    <p>In Now Playing, press the centre button once. When the diamond appears, turn the wheel to move through the track. With the ordinary progress bar showing, the wheel adjusts volume.</p>
+    <p>With the progress bar showing in Now Playing, press the centre button once on the click wheel or twice in Classic Mode. Turn the wheel to move through the track.</p>
   </details>
   <details>
     <summary>How do I go back?</summary>
@@ -94,24 +191,25 @@
   </details>
   <details>
     <summary>Can I change how the wheel looks and feels?</summary>
-    <p>Go to Settings → General to adjust the scroll speed, clicker and haptics. Choose Finish to switch between Silver, Graphite and Limited.</p>
-  </details>
-  <details>
-    <summary>Can I use Spotify?</summary>
-    <p>YourPod works with the Music library on your iPhone. It doesn’t connect to Spotify. You can use music synced from your computer or explore the included demo albums.</p>
+    <p>Go to Settings → General to adjust the scroll speed, clicker and haptics. Switch off Classic Mode to see Finish, where you can choose Silver, Graphite or Limited.</p>
   </details>
   <aside id="contact">
     <h2>Contact Aaron Strickland</h2>
-    <p>Include your iPhone model, iOS version and what happened. Please leave out private photos, account details and passwords.</p>
+    <p>Include your device model, software version and what happened. Please leave out private photos, account details and passwords.</p>
     <a href="mailto:aaron.strickland@icloud.com?subject=YourPod%20support">aaron.strickland@icloud.com</a>
   </aside>
 
   </section>
   <section class="help" id="press">
     <h2 class="big">For the press</h2>
-    <p>Five full-resolution screenshots from the iPhone simulator, the app icon and a short guide to trying YourPod.</p>
-    <div class="links"><a href="./YourPod-Press.zip" download>Download press kit (10.5 MB ZIP)</a>
-    <a href="./YourPod-Facts.pdf">View fact sheet (PDF)</a></div>
+    <p>Each pack includes the original iPhone Duo simulator screenshots of Cover Flow and the unfolded album wall, plus notes in your chosen language.</p>
+    <p><a href="./YourPod-Facts.pdf">View the fact sheet (PDF, 10 MB)</a></p>
+    <h3>Download a press kit</h3><p>ZIP · 5.3 MB each</p>
+    <div class="links"><a href="./YourPod-Press.zip" download hreflang="en-GB" lang="en-GB">English</a>
+    <a href="./YourPod-Duo-fr-FR.zip" download hreflang="fr-FR" lang="fr-FR">Français</a>
+    <a href="./YourPod-Duo-de-DE.zip" download hreflang="de-DE" lang="de-DE">Deutsch</a>
+    <a href="./YourPod-Duo-es-MX.zip" download hreflang="es-MX" lang="es-MX">Español (México)</a>
+    <a href="./YourPod-Duo-zh-Hans.zip" download hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
     <h2 id="charts" tabindex="-1">Where YourPod topped the charts</h2>
     <p>On 20 December 2026, YourPod was No. 1 on the App Store’s paid iPhone Music chart in
       <a href="https://apps.apple.com/fr/iphone/charts/6011?chart=top-paid">France</a>,
@@ -120,13 +218,14 @@
       <a href="https://apps.apple.com/se/iphone/charts/6011?chart=top-paid">Sweden</a> and the
       <a href="https://apps.apple.com/us/iphone/charts/6011?chart=top-paid">US</a>.
       On 21 December it also reached No. 1 in
-      <a href="https://apps.apple.com/ca/iphone/charts/6011?chart=top-paid">Canada</a> and
+      <a href="https://apps.apple.com/ca/iphone/charts/6011?chart=top-paid">Canada</a>,
+      <a href="https://apps.apple.com/it/iphone/charts/6011?chart=top-paid">Italy</a> and
       <a href="https://apps.apple.com/tw/iphone/charts/6011?chart=top-paid">Taiwan</a>.</p>
     <p>These are historical positions. The links open Apple’s current charts.</p>
   </section>
 </main>
 <footer class="wrap">
-  <div class="links"><a href="https://www.facebook.com/profile.php?id=61597284376543">Facebook</a><a href="https://www.instagram.com/yourpodplayer/">Instagram</a><a href="https://x.com/YourPodApp">X @YourPodApp</a><a href="./privacy/">Privacy</a><a data-store href="https://apps.apple.com/gb/app/yourpod/id6848137130?pt=1649180&amp;ct=yourpod_web&amp;mt=8">App Store ↗</a></div>
+  <div class="links"><a href="https://www.facebook.com/profile.php?id=61597284376543">Facebook</a><a href="https://www.instagram.com/yourpodplayer/">Instagram</a><a href="https://x.com/YourPodApp">X @YourPodApp</a><a href="./privacy/">Privacy</a><a data-store href="https://apps.apple.com/app/apple-store/id6848137130?pt=1649180&amp;ct=yourpod_web&amp;mt=8">App Store ↗</a></div>
   <small>© 2026 Aaron Strickland. YourPod is an independent app with no Apple affiliation.</small>
 </footer>
 </body>

@@ -25,8 +25,8 @@ const shareButton = shareBox.querySelector('button');
 const statusText = shareBox.querySelector('[role="status"]');
 const manualLink = shareBox.querySelector('input');
 const invite = {
-  title: 'YourPod',
-  text: 'Which album would you play first?',
+  title: 'YourPod for iPhone Duo',
+  text: 'Unfold your iPhone Duo to see nine album covers. Which would you play first?',
   url: referral.href
 };
 const hasShare = typeof navigator.share === 'function' &&
@@ -69,3 +69,11 @@ controls.addEventListener('click', event => {
   shot.alt = descriptions[name];
   controls.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', item === button));
 });
+
+// Let a support link open its answer, including when changing fragments on this page.
+function openLinkedAnswer() {
+  const answer = document.getElementById(location.hash.slice(1));
+  if (answer && answer.matches('details')) answer.open = true;
+}
+window.addEventListener('hashchange', openLinkedAnswer);
+openLinkedAnswer();

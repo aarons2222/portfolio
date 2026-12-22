@@ -15,6 +15,22 @@ h1 span {color:var(--lemon)}
 .get {display:inline-flex;align-items:center;gap:16px;background:var(--lemon);color:#111937;border-radius:100px;font-weight:700;text-decoration:none;letter-spacing:-.025em;padding:15px 24px;line-height:1.28}
 .get span {font-size:1.2em}
 .get:hover {background:#fff}
+.purchase {display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+.scan,#on-phone {display:none}
+@supports selector(:popover-open) {
+  @media (min-width:801px) and (min-height:500px) {
+    .scan {display:inline-flex;align-items:center;gap:8px;padding:0 4px;letter-spacing:-.018em}
+    .scan:hover {text-decoration:underline;text-underline-offset:4px}
+  }
+  #on-phone:popover-open {display:block}
+}
+#on-phone {max-width:min(90vw,354px);padding:32px 26px 26px;border:none;border-radius:22px;background:#fff;color:var(--ink);text-align:center;box-shadow:0 15px 70px #09175544}
+#on-phone::backdrop {background:#09143b9c}
+#on-phone h2 {font-size:1.28rem;letter-spacing:-.04em;margin:6px 0 12px}
+#on-phone img {display:block;margin:auto;width:min(212px,100%);height:auto;border-radius:0}
+#on-phone p {font-size:.96rem;margin:12px auto 0;color:var(--soft);letter-spacing:-.01em}
+#on-phone button {position:absolute;right:7px;top:6px;width:42px;padding:0;font-size:1.45rem;font-weight:400;color:var(--ink)}
+#on-phone button:focus-visible {outline:2px solid var(--blue);outline-offset:-6px}
 .message small {display:block;margin-top:12px;color:#eef1ff;font-size:.845rem}
 figure {margin:0;position:relative;display:grid;justify-items:center;padding:clamp(36px,4vw,58px) 0 32px}
 .player {position:relative;isolation:isolate}
@@ -47,6 +63,7 @@ footer small {font-size:.87rem}
 @media(max-width:800px){
   .split {grid-template-columns:1fr;gap:0}
   .message {padding:44px 0 0;text-align:center}
+  .purchase {justify-content:center}
   h1 {font-size:clamp(2.6rem,10.7vw,4.4rem)}
   .lead p {margin:18px auto 23px;max-width:31ch}
   .message small {font-size:.81rem}
@@ -61,4 +78,47 @@ footer small {font-size:.87rem}
   nav,.links {gap:16px}
   nav a {font-size:.86rem}
   button {padding:0 13px}
+}
+
+.duo-label{display:block;color:var(--lemon);font-size:clamp(1rem,1.5vw,1.25rem);letter-spacing:-.025em;margin-bottom:16px}
+.lead .split{grid-template-columns:41fr 59fr;gap:2%;padding-block:1.6vw}
+.lead h1{font-size:clamp(3rem,6vw,4.6rem)}
+.duo-pair{position:relative;isolation:isolate;display:grid;grid-template-columns:32fr 65fr;gap:3%;align-items:center;width:100%;max-width:715px;margin:auto}
+.duo-pair:before{content:"";position:absolute;inset:-55% -30%;z-index:-1;background:repeating-radial-gradient(circle,#a2b4ff45 0 1px,transparent 1.5px 13px);mask-image:radial-gradient(closest-side,black 42%,transparent 99%)}
+.duo-pair img{display:block;width:100%;height:auto;border-radius:0;filter:drop-shadow(0 15px 14px #0017534d)}
+.library{grid-template-columns:1fr 1.1fr;gap:6%;overflow:hidden;padding-block:clamp(38px,5vw,75px)}
+.library figure{padding-block:14px}
+.library .player:before{display:none}
+.library .player img{max-width:310px}
+.library .switch{background:#172d8c}
+.library .switch button:focus-visible{outline-color:#e89033;outline-offset:1px}
+@media(min-width:801px) and (max-width:1180px){.lead .split{grid-template-columns:44fr 56fr}.lead .get{font-size:.94rem;padding:14px 16px}.lead p{font-size:1.08rem}.message{padding-block:2rem}}
+@media(max-width:800px){
+  .lead .split{display:flex;flex-direction:column;gap:0;padding:0}
+  .lead .message{display:contents}
+  .duo-label{margin:24px 0 9px}
+  .lead h1{font-size:clamp(2.65rem,12vw,4rem);text-align:center;margin:0}
+  .lead h1 br{display:none}
+  .duo-pair{padding:24px 0 0;max-width:560px;width:min(104%,100vw)}
+  .duo-pair:before{inset:-15% -28%;pointer-events:none}
+  .lead .message>p,.purchase,.message small,.chart-link{order:1;position:relative;text-align:center}
+  .lead .message>p{margin:20px auto 18px;max-width:35ch;text-wrap:balance}
+  .chart-link{margin:22px 0 27px}
+  .library{gap:18px}
+}
+@media(max-width:380px) and (max-height:680px){
+  .duo-label{margin:14px 0 6px}
+  .lead h1{font-size:2.3rem}
+  .duo-pair{padding-top:16px}
+  .lead .message>p{font-size:1rem;margin:14px auto}
+}
+@media(min-width:381px) and (max-width:510px) and (max-height:700px){
+  header.wrap{padding-block:10px}
+  .duo-label{margin:14px 0 7px}
+  .lead h1{font-size:9.6vw}
+  .duo-pair{padding-top:17px}
+  .lead .message>p{font-size:1rem;margin:14px auto;max-width:40ch}
+}
+@media(hover:none) and (pointer:coarse){
+  .scan{display:none}
 }
