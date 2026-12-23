@@ -1,5 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/yourpod", "destination": "https://yourpod.online/", "permanent": true },
+    { "source": "/yourpod/", "destination": "https://yourpod.online/", "permanent": true },
+    { "source": "/yourpod/index.html", "destination": "https://yourpod.online/", "permanent": true },
+    { "source": "/yourpod/privacy", "destination": "https://yourpod.online/privacy", "permanent": true },
+    { "source": "/yourpod/privacy/", "destination": "https://yourpod.online/privacy", "permanent": true },
+    { "source": "/yourpod/privacy/index.html", "destination": "https://yourpod.online/privacy", "permanent": true },
+    { "source": "/yourpod/offline-music", "destination": "https://yourpod.online/offline-music", "permanent": true },
+    { "source": "/yourpod/offline-music/", "destination": "https://yourpod.online/offline-music", "permanent": true },
+    { "source": "/yourpod/offline-music/index.html", "destination": "https://yourpod.online/offline-music", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/yourpod/indexnow.txt",
